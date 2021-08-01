@@ -1,0 +1,1 @@
+Download the latest `CoD1x_Archive.zip` from releases and extract the archive in your Call of Duty directory.
